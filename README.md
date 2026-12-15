@@ -83,7 +83,7 @@ Commands below use `python3`. On Windows use `python`.
 
 ```bash
 git clone https://github.com/oracle/Fusion-Setup-Configuration-Registry.git
-git clone <this-repository-url> fscr-procurement-runbook
+git clone https://github.com/morad1998/fscr-procurement-runbook.git
 ```
 
 **Windows:** FSCR contains paths longer than 260 characters. Extracting the ZIP
