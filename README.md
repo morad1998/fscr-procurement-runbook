@@ -333,7 +333,7 @@ acceptance testing and training.
 ## Licence and attribution
 
 Released under the Universal Permissive License 1.0. See
-[`LICENSE.txt`](LICENSE.txt).
+[`LICENSE.txt`](LICENSE.txt) and [`NOTICE.txt`](NOTICE.txt).
 
 The task names, task codes and functional-area names in `runbook/` are derived
 from FSCR's setup-task catalog, Copyright (c) 2026 Oracle and/or its

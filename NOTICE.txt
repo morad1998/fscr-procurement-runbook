@@ -1,0 +1,16 @@
+fscr-procurement-runbook
+Copyright (c) 2026 the contributors to this repository.
+
+This repository includes material derived from the Oracle Fusion Setup and
+Configuration Registry (FSCR), https://github.com/oracle/Fusion-Setup-Configuration-Registry
+
+    Copyright (c) 2026 Oracle and/or its affiliates.
+    Released under the Universal Permissive License (UPL), Version 1.0.
+
+The derived material is the setup task names, task codes, functional-area
+names and skill paths in the runbook/ folder, which come from FSCR's
+setup-task catalog and skill manifests. The full licence text is in
+LICENSE.txt.
+
+This is an independent community project. It is not an Oracle publication and
+is not endorsed by Oracle. Oracle and Oracle Fusion are trademarks of Oracle.

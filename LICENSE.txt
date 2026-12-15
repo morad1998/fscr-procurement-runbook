@@ -1,6 +1,4 @@
 Copyright (c) 2026 the contributors to this repository.
-Portions derived from the Oracle Fusion Setup and Configuration Registry (FSCR),
-Copyright (c) 2026 Oracle and/or its affiliates.
 
 The Universal Permissive License (UPL), Version 1.0
 
