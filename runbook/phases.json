@@ -1,0 +1,17 @@
+{
+  "offering": "Procurement",
+  "phases": [
+    {"id": 1, "name": "Enterprise foundation", "exit_test": "A test user signs in and can see the procurement business unit.",
+     "functional_areas": ["ORA_ASK_INITIAL_USER", "ORA_ASK_ENTERPRISE_PROFILE", "ORA_ASK_LEGAL_STRUCTURES", "ORA_ASK_FIN_REPORTING_STRUCT", "ORA_ASK_ORGANIZATION_STRUCTURE", "ORA_ASK_WORKFORCE_STRUCTURE", "ORA_ASK_USERS_AND_SECURITY"]},
+    {"id": 2, "name": "Procurement core", "exit_test": "A buyer creates a purchase order for a test supplier and it is approved.",
+     "functional_areas": ["ORA_PO_PURCHASING_CAT_FA", "ORA_EGP_SUPPLIERS", "ORA_PO_APPROVAL_MANAGEMENT_FA", "ORA_PO_PROC_FOUNDATION_FA", "ORA_EGP_FA_ITEMS", "ORA_PO_PURCHASING_FOUNDATION", "ORA_PO_PRC_TRX_ACC_RULES_FA"]},
+    {"id": 3, "name": "Requisition to receipt", "exit_test": "A requisition becomes a purchase order and the goods are received.",
+     "functional_areas": ["PO_SSP_DEPLOYED", "ORA_EXTERNAL_PURCHASE_PRICES", "WSH_ENABLE_RECEIVING", "CMR_RECEIPT_ACCOUNTING"]},
+    {"id": 4, "name": "Invoice to pay", "exit_test": "A supplier invoice is matched to the receipt, taxed, approved and paid.",
+     "functional_areas": ["FIN_PAYABLES_DEPLOYED", "ORA_FIN_PAYMENTS", "ORA_CE_CASH_MGMT_BANK", "FIN_APPLICABILITY_ZX"]},
+    {"id": 5, "name": "Strategic procurement (optional)", "exit_test": "A negotiation is published, a supplier responds through the portal, and it is awarded.",
+     "functional_areas": ["ORA_CJM_SUPPLIER_INCENTIVES", "PO_SUP_PORTAL_DEPLOYED", "PO_SOURCING_DEPLOYED", "ORA_PO_QUALIFICATION_DEPLOYED", "OKC_PROC_CONTRACTS_ENABLED", "ORA_PO_COMPLIANCE_CHECKLISTS_FA"]},
+    {"id": 6, "name": "Extensions (optional)", "exit_test": "Deployed flexfields appear on the purchasing pages.",
+     "functional_areas": ["ORA_SUS_SUSTAINABILITY", "ORA_ASK_APPLICATION_EXTENSIONS"]}
+  ]
+}

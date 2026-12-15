@@ -1,0 +1,101 @@
+{
+  "total": {
+    "occurrences": 577,
+    "unique": 404,
+    "mandatory": 75,
+    "skill": 152,
+    "guidance": 48,
+    "none": 204,
+    "mandatory_without_skill": 31,
+    "review_skill_choice": 16
+  },
+  "phases": [
+    {
+      "id": 1,
+      "name": "Enterprise foundation",
+      "functional_areas": 7,
+      "occurrences": 76,
+      "unique": 75,
+      "mandatory": 30,
+      "skill": 42,
+      "guidance": 11,
+      "none": 22,
+      "mandatory_without_skill": 5,
+      "review_skill_choice": 12
+    },
+    {
+      "id": 2,
+      "name": "Procurement core",
+      "functional_areas": 7,
+      "occurrences": 115,
+      "unique": 111,
+      "mandatory": 13,
+      "skill": 62,
+      "guidance": 18,
+      "none": 31,
+      "mandatory_without_skill": 4,
+      "review_skill_choice": 0
+    },
+    {
+      "id": 3,
+      "name": "Requisition to receipt",
+      "functional_areas": 4,
+      "occurrences": 105,
+      "unique": 31,
+      "mandatory": 6,
+      "skill": 9,
+      "guidance": 5,
+      "none": 17,
+      "mandatory_without_skill": 1,
+      "review_skill_choice": 0
+    },
+    {
+      "id": 4,
+      "name": "Invoice to pay",
+      "functional_areas": 4,
+      "occurrences": 143,
+      "unique": 96,
+      "mandatory": 10,
+      "skill": 26,
+      "guidance": 0,
+      "none": 70,
+      "mandatory_without_skill": 6,
+      "review_skill_choice": 0
+    },
+    {
+      "id": 5,
+      "name": "Strategic procurement (optional)",
+      "functional_areas": 6,
+      "occurrences": 96,
+      "unique": 54,
+      "mandatory": 9,
+      "skill": 12,
+      "guidance": 9,
+      "none": 33,
+      "mandatory_without_skill": 8,
+      "review_skill_choice": 0
+    },
+    {
+      "id": 6,
+      "name": "Extensions (optional)",
+      "functional_areas": 2,
+      "occurrences": 42,
+      "unique": 37,
+      "mandatory": 7,
+      "skill": 1,
+      "guidance": 5,
+      "none": 31,
+      "mandatory_without_skill": 7,
+      "review_skill_choice": 4
+    }
+  ],
+  "routes": {
+    "Manual in Fusion (no FSCR content)": 204,
+    "Data Loader, FSM CSV import": 82,
+    "Data Loader, REST": 49,
+    "Manual, with FSCR guidance file": 48,
+    "Task skill, no loader route declared": 15,
+    "Data Loader, FBDI": 4,
+    "CX import": 2
+  }
+}
